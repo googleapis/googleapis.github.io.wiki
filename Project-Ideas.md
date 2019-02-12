@@ -13,6 +13,7 @@ Build Protocol Buffer Compiler (protoc) plugins that generate API client librari
 
 * **Expected Outcomes:** Tools that simplify consumption of gRPC APIs in new languages.
 * **Skills Desired:** Programming languages, networking, documentation.
+* **Mentors:** [Tim Burks](https://github.com/timburks), [Noah Dietz](https://github.com/noahdietz)
 * **Difficulty:** Medium to Hard
 ---
 ### Prototype and implement better API client libraries.
@@ -21,6 +22,7 @@ Rethink the API client experience in your favorite language by refactoring a gen
 
 * **Expected Outcomes:** More usable API client libraries
 * **Skills Desired:** Programming languages, design patterns.
+* **Mentors:** [Tim Burks](https://github.com/timburks), [Noah Dietz](https://github.com/noahdietz)
 * **Difficulty:** Easy to Hard
 ---
 ### Build tools that bridge OpenAPI and gRPC.
@@ -29,5 +31,6 @@ The OpenAPI Specification is a popular way to describe REST APIs. With gRPC’s 
 
 * **Expected Outcomes:** Tools that make it easy to implement REST APIs with gRPC.
 * **Skills Desired:**  Programming languages, networking, analysis.
+* **Mentors:** [Tim Burks](https://github.com/timburks), [Noah Dietz](https://github.com/noahdietz)
 * **Difficulty:** Easy to Hard
 ---
