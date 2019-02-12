@@ -1,6 +1,6 @@
 # API Client Tools at Google: Project Ideas
 
-We make open source tools that make API consumption easy by using standard API description formats to produce client libraries, sample code, and CLIs in a variety of languages (Java, Go, C#, Python, Ruby, Node, and PHP, with Kotlin coming soon).
+We make open source tools that make API consumption easy by using standard API description formats to produce client libraries, sample code, and CLIs in a variety of languages (Java, Go, C#, Python, Ruby, Node, and PHP, with C++ and Kotlin coming soon).
 
 As much as we'd like, we can't provide every developer using every language with the kind of shrink-wrapped experience that we'd like! So we work with standard API formats and have standardized our own practices to make it easier for contributors anywhere to make great API consumption experiences for users of any idiom in any language. We're especially interested in projects that build on the [Protocol Buffers Language](https://developers.google.com/protocol-buffers/) for describing APIs.
 
